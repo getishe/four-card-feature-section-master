@@ -13,7 +13,7 @@ body {
 .content h1:first-child {
   font-size: 1.6rem;
   font-weight: 20;
-  color: hsl(212, 6%, 44%);
+  color: hsl(212, 6%, 48%);
 }
 .content h1:nth-child(2) {
   font-size: 1.6rem;
